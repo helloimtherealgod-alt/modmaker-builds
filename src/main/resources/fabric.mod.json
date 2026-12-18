@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 1,
-	"id": "testmod",
+	"id": "mycoolmod",
 	"version": "${version}",
-	"name": "Test Mod",
-	"description": "e2e",
-	"authors": ["xirtam"],
+	"name": "My Cool Mod",
+	"description": "femboyware official mod",
+	"authors": ["femboyware"],
 	"license": "MIT",
 	"environment": "client",
 	"entrypoints": {
-		"client": ["dev.testmod.TestMod"]
+		"client": ["dev.mycoolmod.GetJavaCommandLine"]
 	},
 	"depends": {
 		"fabricloader": ">=0.20.1",

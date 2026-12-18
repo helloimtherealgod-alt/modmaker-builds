@@ -20,4 +20,4 @@ stonecutter {
     }
 }
 
-rootProject.name = "testmod"
+rootProject.name = "mycoolmod"

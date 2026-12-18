@@ -1,7 +1,7 @@
-mod.id = "testmod"
-mod.name = "Test Mod"
-mod.group = "dev.testmod"
-mod.version = "1.0"
+mod.id = "mycoolmod"
+mod.name = "My Cool Mod"
+mod.group = "dev.mycoolmod"
+mod.version = "v6.34"
 
 deps.fabric_loader = "0.20.1"
 loomx.loom_version = "1.18-SNAPSHOT"
