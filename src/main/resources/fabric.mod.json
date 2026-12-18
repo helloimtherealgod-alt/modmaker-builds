@@ -3,7 +3,7 @@
 	"id": "testmod",
 	"version": "${version}",
 	"name": "Test Mod",
-	"description": "end-to-end build check",
+	"description": "e2e",
 	"authors": ["xirtam"],
 	"license": "MIT",
 	"environment": "client",
